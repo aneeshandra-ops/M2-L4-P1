@@ -1,0 +1,36 @@
+input[type="text"] {
+    border: 4px dashed blue;
+}
+
+input[type="password"] {
+    border: 5px solid burlywood;
+}
+
+ul>li {
+    color: rgb(252, 202, 0);
+}
+
+ul li:nth-child(2) {
+    background-color: aqua;
+}
+
+ul li:hover{
+    color: rgb(101, 24, 255);
+}
+
+h1+p {
+    font-weight: bold;
+    color: brown;
+}
+
+h1:hover {
+    color: rgb(185, 119, 248);
+}
+
+a::after {
+    content: "-->>";
+}
+
+a:hover {
+    color: deeppink;
+}
